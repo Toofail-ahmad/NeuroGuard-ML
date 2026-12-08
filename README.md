@@ -214,12 +214,8 @@ NeuroGuard-ML/
 
 ---
 
-## Author
 
-**Md Athar Ali**
 
-- GitHub: [https://github.com/Athar786-Ali](https://github.com/Athar786-Ali)
 
----
 
 *NeuroGuard ML — because a model that doesn't know when it's wrong is a model you can't trust.*
