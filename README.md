@@ -20,7 +20,7 @@ A model that fails silently with high confidence is dangerous in any production 
 
 ## Architecture
 
-NeuroGuard ML uses a **3-Model Ensemble** feeding into a calibrated meta-learner:
+NeuroGuard ML uses a **3-Model Ensemble** feeding into a calibrated meta-learner :
 
 ```
 Input Text
