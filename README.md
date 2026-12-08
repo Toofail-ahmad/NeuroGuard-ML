@@ -36,7 +36,7 @@ Input Text
       Calibrated Random Forest (200 trees, max_depth=5)
              │
              ▼
-      Failure Probability → thresholded at 0.107 (validation-tuned)
+      Failure Probability → thresholded at 0.107 (validation-tuned).
 ```
 
 ### Data Flow
