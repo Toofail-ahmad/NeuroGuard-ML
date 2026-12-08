@@ -140,7 +140,7 @@ The meta-model is a **Calibrated Random Forest** (200 trees, `max_depth=5`) with
 - **Server:** Gunicorn 22.0.0
 - **Language:** Python 3.11
 
----
+----
 
 ## Local Setup
 
