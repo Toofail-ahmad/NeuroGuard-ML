@@ -6,7 +6,7 @@
 
 ## Problem Statement
 
-DistilBERT fine-tuned on SST-2 achieves ~95% accuracy on sentiment classification. That sounds excellent — until you realize it means **1 in 20 predictions is wrong**, and worse, the model is often **>95% confident on those wrong predictions**.
+DistilBERT fine-tuned on SST-2 achieves ~95% accuracy on sentiment classification. That sounds excellent — Until you realize it means **1 in 20 predictions is wrong**, and worse, the model is often **>95% confident on those wrong predictions**.
 
 | Metric | Value |
 |---|---|
